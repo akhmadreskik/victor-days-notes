@@ -1,0 +1,9 @@
+<resources>
+<color name="blue">#07130F</color>
+<style name="Imperial" parent="@android:style/Theme.Material.NoActionBar">
+<item name="android:windowBackground">#090F0D</item><item name="android:colorAccent">#49DBA1</item><item name="android:fontFamily">sans</item>
+<item name="android:alertDialogTheme">@style/Panel</item></style>
+<style name="Panel" parent="@android:style/Theme.Material.Dialog.Alert">
+<item name="android:windowBackground">@drawable/panel</item><item name="android:colorAccent">#51E4AE</item><item name="android:colorBackground">#13251F</item>
+<item name="android:textColorPrimary">#F6F4EB</item><item name="android:textColorSecondary">#ABC3B9</item>
+</style></resources>
